@@ -24,7 +24,7 @@
 ---
 
 ## 💼 Relevant Experience Highlights
-- **Front Desk Administrator — Lipi Marketing Pvt Ltd** *(Mar 2023 – Nov 2025)*
+- **Hr Cum Secretary  — Lipi Marketing Pvt Ltd** *(Mar 2023 – Present) *
   - Tracked vendor attendance, billing accuracy, staff duty rosters, and consumable stock levels; compiled weekly operational performance reports for management.
 - **Front Desk Executive — Prorganiq Herbal Company** *(Jun 2022 – Mar 2023)*
   - Handled monthly financial reporting, payment recording, inventory monitoring, and process cost-reduction tracking in company databases.
