@@ -4,12 +4,12 @@
 
 📍 Chennai, India  
 📧 subhashamca@gmail.com  
-🔗 [LinkedIn: Subha Ravi](https://www.linkedin.com/) *(replace with your profile URL)*
+🔗 [LinkedIn: Subha Ravi](https://www.linkedin.com/) 
 
 ---
 
 ## 📊 About Me
-- **8+ years of hands-on experience** managing daily operational data, inventory levels, payroll, vendor billing, and monthly financial reporting across corporate and educational environments.
+- **6+ years of hands-on experience** managing daily operational data, inventory levels, payroll, vendor billing, and monthly financial reporting across corporate and educational environments.
 - Currently transitioning into **Data Analytics**—combining strong business operations domain knowledge with structured data cleaning, Excel modeling, SQL, and Python.
 - Academic background in **Master of Computer Applications (MCA)** and **Bachelor of Computer Applications (BCA)** with foundational database and software development training.
 
@@ -34,7 +34,11 @@
 ---
 
 ## 📂 Featured Projects & Learning Repositories
-*(Update these links as you publish your repositories)*
+*(
+1.aOverview –SubhaRavi-DA/B27-EA-1-Data-Exploration: Is about Understanding main aim excel main function usage 
+1.b-Excel -Dataset-Excel Assignment 1 - Data Exploration.xlsx 
+1.b-  ReadmeMd   file -explain about Data Exploration with syntax
+B27-EA-1-Data-Exploration/README.md at main · SubhaRavi-DA/B27-EA-1-Data-Exploration )*
 - **[`data-analytics-learning-log`](#)** — Weekly exercises, datasets, and notes covering Excel, SQL, and Python for business analysis.
 - **[`inventory-and-expense-tracker`](#)** — Structured spreadsheet and reporting model for tracking stock movement, vendor billing, and monthly P&L summaries.
 - **Automated Textile Management System** *(Academic Project)* — Built using Visual Basic.NET and MS Access to digitize and manage textile inventory and business records.
